@@ -1,0 +1,24 @@
+# 실행하면 생성되는 결과물 (코드로 재현 가능하므로 저장소에는 올리지 않음)
+outputs/
+
+# 실행하면 재생성되는 외부데이터 (fetch_external_data.py)
+external_data/*.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+*.swp
+
+# Claude Code local session dir
+.claude/
+
+# 원본 과제 안내문 -- 출제사와의 confidentiality 문제 소지가 있어 기본적으로 제외
+# (공개해도 무방하다고 판단되면 이 줄을 지우고 git add -f guide.txt 로 추가하세요)
+guide.txt
+

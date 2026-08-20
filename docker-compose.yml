@@ -1,0 +1,10 @@
+services:
+  jupyter:
+    build:
+      context: ./docker
+    container_name: henry-hub-jupyter
+    ports:
+      - "8888:8888"
+    volumes:
+      - .:/home/jovyan/work
+    restart: unless-stopped
